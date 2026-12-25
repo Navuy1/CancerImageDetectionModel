@@ -73,6 +73,6 @@ CancerImageDetectionModel/
 └── cancerimagedetectionmodel.py   # Full model definition, training loop, and evaluation
 ```
 
-## Author
+## Developer
 
-Yuvan — submitted as part of the MIT Maker Portfolio.
+Yuvan Katamaneni — submitted as part of the MIT Maker Portfolio.
